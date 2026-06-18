@@ -1,0 +1,24 @@
+# Build artifacts
+/build/
+/bin/
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Toolchain (provisioned outside the repo, but ignore if dropped here)
+/.toolchain/
+/tools/
+
+# Python virtual env (not part of this C++ project)
+/.venv/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
